@@ -10,7 +10,7 @@ from pydantic import BaseModel
 from . import config, graph
 from .providers import list_scenarios
 
-app = FastAPI(title="Incident Commander")
+app = FastAPI(title="Error Response")
 # DNS rebinding 방지: 로컬 호스트 이름만 허용
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"])
 
