@@ -155,7 +155,3 @@ curl -sG localhost:16686/jaeger/ui/api/traces \
 | CPU/메모리 | 컨테이너 지표는 Docker 소켓 필요 | Colima에서 수집 확인 필요 |
 | DB 지표 | receiver 지표·이벤트만 | 4.1 참고 |
 | 함정 데이터 | Demo에 평상시 WARN/오류가 있을 수 있음 [미검증] | baseline에서 확인 후, 부족하면 `synthetic: true`로 추가 |
-| 기본 모델 `gpt-4.1-mini` | **2027-01-14 종료 예정** | 아래 참고 |
-
-### 모델 종료 일정
-OpenAI [지원 종료 문서](https://developers.openai.com/api/docs/deprecations)에 따르면 `gpt-4.1-mini-2025-04-14`는 2027-01-14에 종료되며 권장 대체 모델은 `gpt-6-luna`입니다(검색 결과로 확인, 페이지 직접 열람은 하지 않음). 별칭 `gpt-4.1-mini`의 종료일은 2차 자료 근거라 확실도가 낮습니다. 과제 발표·평가가 그 이후라면 처음부터 대체 모델로 평가해야 합니다. 대체 모델의 가격·기능은 확인하지 않았습니다.
