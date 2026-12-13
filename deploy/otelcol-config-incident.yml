@@ -1,0 +1,22 @@
+# Demo 3.2.0의 otelcol-config-extras.yml 자리에 대신 마운트합니다 (deploy/env.sh).
+# Collector는 배열을 병합하지 않고 교체하므로 파이프라인 목록을 전부 다시 적습니다.
+processors:
+  # postgresql receiver는 차단이 없을 때 시각 필드를 "" 로 보냅니다. OpenSearch가 이 필드를
+  # date 로 매핑하므로 문서 전체가 mapping_parser_exception 으로 유실됩니다.
+  transform/incident_db_events:
+    error_mode: ignore
+    log_statements:
+      - context: log
+        statements:
+          - delete_key(attributes, "postgresql.blocking.start_time") where attributes["postgresql.blocking.start_time"] == ""
+          - delete_key(attributes, "postgresql.blocking.transaction.start_time") where attributes["postgresql.blocking.transaction.start_time"] == ""
+          - delete_key(attributes, "postgresql.query_start") where attributes["postgresql.query_start"] == ""
+          - delete_key(attributes, "postgresql.backend.connection.start") where attributes["postgresql.backend.connection.start"] == ""
+
+service:
+  pipelines:
+    logs:
+      processors: [resource_detection, memory_limiter, transform/sanitize_logs, transform/browser_events, transform/incident_db_events]
+    metrics:
+      # 원본 목록에서 kafkametrics 만 제외 (minimal 모드에는 Kafka 가 없음)
+      receivers: [docker_stats, http_check/frontend-proxy, host_metrics, nginx, otlp, redis, postgresql, prometheus/ad, span_metrics]

@@ -1,0 +1,16 @@
+# OpenTelemetry Demo 3.2.0 override. Demo 디렉터리에서 마지막 -f 로 지정합니다.
+# 조회 포트를 localhost에 고정합니다 (Prometheus 9090은 원본에서 이미 고정).
+services:
+  opensearch:
+    ports:
+      - "127.0.0.1:9200:9200"
+    # 느린 장비에서는 기동이 60초를 넘겨 원본 헬스체크가 실패할 수 있음
+    healthcheck:
+      start_period: 180s
+  jaeger:
+    ports:
+      - "127.0.0.1:16686:16686"
+  # 브라우저(Chromium) 부하가 4 vCPU 중 1개 이상을 써서 끔. HTTP 부하는 유지.
+  load-generator:
+    environment:
+      - LOCUST_BROWSER_TRAFFIC_ENABLED=false

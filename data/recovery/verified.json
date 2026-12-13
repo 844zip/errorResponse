@@ -1,0 +1,40 @@
+{
+  "scn-01": [
+    {
+      "action_type": "stop_blocking_job",
+      "target_service": "batch-worker"
+    }
+  ],
+  "scn-02": [
+    {
+      "action_type": "disable_cache_and_restart",
+      "target_service": "report-service"
+    }
+  ],
+  "scn-03": [
+    {
+      "action_type": "rollback_release",
+      "target_service": "search-service"
+    }
+  ],
+  "scn-04": [
+    {
+      "action_type": "update_credentials",
+      "target_service": "notification-service"
+    },
+    {
+      "action_type": "rollback_config",
+      "target_service": "notification-service"
+    }
+  ],
+  "scn-05": [
+    {
+      "action_type": "rollback_config",
+      "target_service": "event-consumer"
+    },
+    {
+      "action_type": "scale_resources",
+      "target_service": "event-consumer"
+    }
+  ]
+}

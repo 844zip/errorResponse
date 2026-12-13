@@ -1,0 +1,56 @@
+{
+  "scenario_id": "scn-03",
+  "root_cause_category": "cpu_saturation",
+  "root_service": "search-service",
+  "keywords": [
+    "cpu",
+    "regex",
+    "정규식"
+  ],
+  "key_evidence_ids": [
+    "log:syn-scn-03-0001",
+    "met:syn-scn-03-0004",
+    "met:syn-scn-03-0005",
+    "met:syn-scn-03-0006",
+    "met:syn-scn-03-0007",
+    "met:syn-scn-03-0024",
+    "met:syn-scn-03-0025",
+    "met:syn-scn-03-0026",
+    "log:syn-scn-03-0082",
+    "spn:synscn030083:scn-03-0083",
+    "log:syn-scn-03-0085",
+    "spn:synscn030086:scn-03-0086",
+    "log:syn-scn-03-0088",
+    "spn:synscn030089:scn-03-0089",
+    "log:syn-scn-03-0091",
+    "spn:synscn030092:scn-03-0092",
+    "log:syn-scn-03-0094",
+    "spn:synscn030095:scn-03-0095",
+    "log:syn-scn-03-0097",
+    "spn:synscn030098:scn-03-0098",
+    "log:syn-scn-03-0100",
+    "spn:synscn030101:scn-03-0101",
+    "log:syn-scn-03-0103",
+    "spn:synscn030104:scn-03-0104",
+    "log:syn-scn-03-0106",
+    "spn:synscn030107:scn-03-0107",
+    "log:syn-scn-03-0109",
+    "spn:synscn030110:scn-03-0110",
+    "log:syn-scn-03-0112",
+    "spn:synscn030113:scn-03-0113",
+    "log:syn-scn-03-0115",
+    "spn:synscn030116:scn-03-0116",
+    "log:syn-scn-03-0118",
+    "spn:synscn030119:scn-03-0119"
+  ],
+  "distractor_ids": [
+    "log:syn-scn-03-0121"
+  ],
+  "accepted_actions": [
+    {
+      "action_type": "rollback_release",
+      "target_service": "search-service"
+    }
+  ],
+  "data_note": "합성 데이터"
+}

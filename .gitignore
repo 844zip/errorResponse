@@ -1,0 +1,40 @@
+# 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# 로컬 데이터와 실행 결과 (원본 수집 데이터는 호스트 정보를 포함)
+data/raw/
+data/snapshots/
+evaluation/ground_truth/*.capture.json
+evaluation/runs/
+*.sqlite
+*.log
+
+# 가상 머신 / 컨테이너 런타임
+.incident-tools/
+.colima/
+.lima/
+*.qcow2
+*.img
+
+# 편집기 / OS
+.DS_Store
+.vscode/
+.idea/
+.claude/

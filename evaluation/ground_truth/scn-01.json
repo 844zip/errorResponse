@@ -1,0 +1,55 @@
+{
+  "scenario_id": "scn-01",
+  "root_cause_category": "db_lock",
+  "root_service": "batch-worker",
+  "keywords": [
+    "lock",
+    "락",
+    "잠금"
+  ],
+  "key_evidence_ids": [
+    "log:syn-scn-01-0001",
+    "log:syn-scn-01-0002",
+    "spn:synscn010004:scn-01-0004",
+    "log:syn-scn-01-0006",
+    "log:syn-scn-01-0007",
+    "spn:synscn010009:scn-01-0009",
+    "log:syn-scn-01-0011",
+    "log:syn-scn-01-0012",
+    "spn:synscn010014:scn-01-0014",
+    "log:syn-scn-01-0016",
+    "log:syn-scn-01-0017",
+    "spn:synscn010019:scn-01-0019",
+    "log:syn-scn-01-0021",
+    "log:syn-scn-01-0022",
+    "spn:synscn010024:scn-01-0024",
+    "log:syn-scn-01-0026",
+    "log:syn-scn-01-0027",
+    "spn:synscn010029:scn-01-0029",
+    "log:syn-scn-01-0031",
+    "log:syn-scn-01-0032",
+    "spn:synscn010034:scn-01-0034",
+    "log:syn-scn-01-0036",
+    "log:syn-scn-01-0037",
+    "spn:synscn010039:scn-01-0039",
+    "log:syn-scn-01-0041",
+    "log:syn-scn-01-0042",
+    "spn:synscn010044:scn-01-0044",
+    "log:syn-scn-01-0046",
+    "log:syn-scn-01-0047",
+    "spn:synscn010049:scn-01-0049",
+    "met:syn-scn-01-0053",
+    "met:syn-scn-01-0054",
+    "met:syn-scn-01-0055"
+  ],
+  "distractor_ids": [
+    "log:syn-scn-01-0171"
+  ],
+  "accepted_actions": [
+    {
+      "action_type": "stop_blocking_job",
+      "target_service": "batch-worker"
+    }
+  ],
+  "data_note": "합성 데이터"
+}

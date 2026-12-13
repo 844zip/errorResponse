@@ -1,0 +1,61 @@
+{
+  "scenario_id": "scn-05",
+  "root_cause_category": "message_backlog",
+  "root_service": "event-consumer",
+  "keywords": [
+    "lag",
+    "지연",
+    "concurrency",
+    "동시"
+  ],
+  "key_evidence_ids": [
+    "log:syn-scn-05-0001",
+    "met:syn-scn-05-0005",
+    "met:syn-scn-05-0006",
+    "met:syn-scn-05-0007",
+    "met:syn-scn-05-0008",
+    "met:syn-scn-05-0009",
+    "met:syn-scn-05-0024",
+    "met:syn-scn-05-0025",
+    "met:syn-scn-05-0026",
+    "log:syn-scn-05-0082",
+    "spn:synscn050083:scn-05-0083",
+    "log:syn-scn-05-0084",
+    "spn:synscn050085:scn-05-0085",
+    "log:syn-scn-05-0086",
+    "spn:synscn050087:scn-05-0087",
+    "log:syn-scn-05-0088",
+    "spn:synscn050089:scn-05-0089",
+    "log:syn-scn-05-0090",
+    "spn:synscn050091:scn-05-0091",
+    "log:syn-scn-05-0092",
+    "spn:synscn050093:scn-05-0093",
+    "log:syn-scn-05-0094",
+    "spn:synscn050095:scn-05-0095",
+    "log:syn-scn-05-0096",
+    "spn:synscn050097:scn-05-0097",
+    "log:syn-scn-05-0098",
+    "spn:synscn050099:scn-05-0099",
+    "log:syn-scn-05-0100",
+    "spn:synscn050101:scn-05-0101",
+    "log:syn-scn-05-0102",
+    "spn:synscn050103:scn-05-0103",
+    "log:syn-scn-05-0104",
+    "spn:synscn050105:scn-05-0105"
+  ],
+  "distractor_ids": [
+    "log:syn-scn-05-0106",
+    "met:syn-scn-05-0112"
+  ],
+  "accepted_actions": [
+    {
+      "action_type": "rollback_config",
+      "target_service": "event-consumer"
+    },
+    {
+      "action_type": "scale_resources",
+      "target_service": "event-consumer"
+    }
+  ],
+  "data_note": "합성 데이터"
+}
