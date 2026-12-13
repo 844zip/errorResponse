@@ -209,7 +209,7 @@ SCENARIOS = {
     "scn-04": (email_failure, "이메일 발송 실패", "가입 확인 메일이 도착하지 않는다는 문의가 늘고 있습니다.",
                "authentication_failure", "notification-service", ["update_credentials", "rollback_config"],
                ["authentication", "인증", "credential", "자격"]),
-    "scn-05": (queue_lag, "Kafka 메시지 큐 처리 지연", "이벤트 처리 결과가 화면에 수 분 늦게 반영됩니다.",
+    "scn-05": (queue_lag, "메시지 처리 지연", "이벤트 처리 결과가 화면에 수 분 늦게 반영됩니다.",
                "message_backlog", "event-consumer", ["rollback_config", "scale_resources"],
                ["lag", "지연", "concurrency", "동시"]),
 }
